@@ -12,7 +12,7 @@
 
 ### About me
 
-I build bots and backend systems, and I care about clean, efficient code. Most of my work is JavaScript and TypeScript on Node.js, with MongoDB for data. I live in the terminal.
+I build bots and backend systems, and I care about clean, efficient code. Most of my work is JavaScript on Node.js, with MongoDB for data. I live in the terminal.
 
 <br />
 
